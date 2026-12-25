@@ -1,0 +1,7 @@
+data/
+node_modules/
+dist/
+.vercel/
+backend/.build/
+backend/study_backend
+backend/study_backend.exe
